@@ -1,0 +1,12 @@
+<?php
+header("Content-Type: application/json; charset=utf-8");
+
+$evento = [
+    "titulo" => "3AMS",
+    "data" => "tarde",
+    "local" =>" Eldorado",
+    
+];
+
+http_response_code(200);
+echo json_encode($turma, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);

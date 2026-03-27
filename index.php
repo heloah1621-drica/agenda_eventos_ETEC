@@ -6,13 +6,16 @@
     <title>PW3 - Api simples com PHP</title>
 </head>
 <body>
-    <h3>PW3 - Api simples com PHP<h3>
-        <p>Acesse o link <a href="evento.php"> para ver o JSON</a></p>
+    <h3> Agenda de Eventos da ETEC<h3>
+        <p>Acesse o link <a href="evento_get.php"> para ver o JSON</a></p>
 
-    <form action="evento.php" method="post">
-        <input type="text" name="titulo" placeholder="Digite o nome do evento"/>
-        <input type="date" name="data" placeholder="Digite a data"/>
-        <input type="text" name="local" placeholder="Digite o local do evento"/>
+    <form action="post_evento.php" method="post">
+        <input type="text" name="titulo" placeholder="Digite o nome do evento"/><br>
+
+        <input type="date" name="data" placeholder="Digite a data"/><br>
+
+        <input type="text" name="local" placeholder="Digite o local do evento"/><br>
+
         <button type="submit">Salvar</button>
 </body>
 </html>
